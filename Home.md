@@ -16,3 +16,4 @@ def BFS(graph, start, end):
           queue.push(nodes);
           #other processing work
 
+总结java里的stack实现
