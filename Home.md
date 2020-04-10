@@ -1,6 +1,7 @@
 Welcome to the Algorithm wiki!
 
-BFS(Breadth First Search)广度优先：visit all node and only visit each node for one time
+BFS(Breadth First Search)广度优先：visit all node and only visit each node for one time.
+Stack is suitable for BFS.
 
 def BFS(graph, start, end):
 
